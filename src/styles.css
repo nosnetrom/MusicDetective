@@ -68,6 +68,8 @@
     line-height: 100%;
     font-weight: 600;
     letter-spacing: -0.0625rem;
+    border-left: solid 0.25rem var(--my-maroon-accent);
+    padding-left: 0.5rem;
   }
 
   p {
